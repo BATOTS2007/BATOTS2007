@@ -26,5 +26,5 @@ New Era University
 
 ## Connect With Me
 
-- **LinkedIn:** [My LinkedIn Profile]([LINKEDIN_PROFILE_URL](https://www.linkedin.com/in/molina-izer-czerafin-763976448/))
+- **LinkedIn:** [My LinkedIn Profile]([(https://www.linkedin.com/in/molina-izer-czerafin-763976448/))
 - **Email:** icmolina.0918@gmail.com
