@@ -9,7 +9,7 @@ I am Izer Czerafin Molina, with a flair for coding and database management skill
 
 **BS Information Technology**  
 New Era University  
-2026 – Present
+2025 – Present
 
 ## Certifications
 
